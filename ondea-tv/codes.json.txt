@@ -1,0 +1,35 @@
+{
+ "salt": "ondea-a6f5ca8dc4434866",
+ "codes": [
+  {
+   "h": "b38e00b359a89941f63a73a56c926709db941bb9eb61f394b4031ff73cfec2ca",
+   "label": "admin",
+   "exp": null,
+   "off": false
+  },
+  {
+   "h": "991255a60aa7fb023f41198c4ce6c7da49a4f0cf19a2a1166f2f31e47ff73b56",
+   "label": "code 2",
+   "exp": null,
+   "off": false
+  },
+  {
+   "h": "f787f01c34f36aa7025d35232636016d4150c63b4a36ccad13f37afb4846ea30",
+   "label": "code 3",
+   "exp": null,
+   "off": false
+  },
+  {
+   "h": "6ad7ac6bfb6a4d61e91c9d82fdf04bba1a858b56fc74ffdba713474015568b7a",
+   "label": "code 4",
+   "exp": null,
+   "off": false
+  },
+  {
+   "h": "607cb9fc5ddf0e53ea84fc31662a488b5301da0c4f0f066ad6bf1c3f7b9fe0c3",
+   "label": "code 5",
+   "exp": null,
+   "off": false
+  }
+ ]
+}
