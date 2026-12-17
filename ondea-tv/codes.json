@@ -1,10 +1,16 @@
-{
+ {
  "salt": "ondea-a6f5ca8dc4434866",
  "codes": [
   {
    "h": "b4f5558e67d25d511eebc806753b4d4adebf6d34793addc2dddc85a169bec5bb",
    "label": "HGAS",
    "exp": "2040-01-30",
+   "off": false
+  },
+  {
+   "h": "b9538313a7bb92a1321d51a70be1ef403ee223b6898e256bd1ce2103c6c5767a",
+   "label": "d",
+   "exp": "12050-01-01",
    "off": false
   }
  ]
